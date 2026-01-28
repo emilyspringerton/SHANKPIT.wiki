@@ -1,5 +1,3 @@
-🧭 2026: Documentation-First Engineering (Unironically Powerful)
-
 Here’s what you’ve already accidentally invented:
 
 1. Docs as a Design Constraint
